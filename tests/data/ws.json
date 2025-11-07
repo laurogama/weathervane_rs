@@ -1,0 +1,59 @@
+{
+  "request": {
+    "type": "City",
+    "query": "Brasilia, Brazil",
+    "language": "en",
+    "unit": "m"
+  },
+  "location": {
+    "name": "Brasilia",
+    "country": "Brazil",
+    "region": "Distrito Federal",
+    "lat": "-15.783",
+    "lon": "-47.917",
+    "timezone_id": "America\\/Sao_Paulo",
+    "localtime": "2025-10-31 16:59",
+    "localtime_epoch": 1761929940,
+    "utc_offset": "-3.0"
+  },
+  "current": {
+    "observation_time": "07:59 PM",
+    "temperature": 26.1,
+    "weather_code": 116,
+    "weather_icons": [
+      "https:\\/\\/cdn.worldweatheronline.com\\/images\\/wsymbols01_png_64\\/wsymbol_0002_sunny_intervals.png"
+    ],
+    "weather_descriptions": [
+      "Partly cloudy"
+    ],
+    "astro": {
+      "sunrise": "05:36 AM",
+      "sunset": "06:15 PM",
+      "moonrise": "01:39 PM",
+      "moonset": "01:45 AM",
+      "moon_phase": "Waxing Gibbous",
+      "moon_illumination": 63
+    },
+    "air_quality": {
+      "co": "320.85",
+      "no2": "14.75",
+      "o3": "91",
+      "so2": "3.45",
+      "pm2_5": "16.55",
+      "pm10": "16.65",
+      "us-epa-index": "2",
+      "gb-defra-index": "2"
+    },
+    "wind_speed": 12,
+    "wind_degree": 95,
+    "wind_dir": "E",
+    "pressure": 1017,
+    "precip": 1.1,
+    "humidity": 61,
+    "cloudcover": 75,
+    "feelslike": 29,
+    "uv_index": 1,
+    "visibility": 10,
+    "is_day": "yes"
+  }
+}
